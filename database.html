@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Database</title>
+  <link href="https://fonts.googleapis.com/css2?family=Balthazar&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Balthazar', serif;
+      background-color: #ffffff;
+      color: #111;
+      margin: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      font-size: 18px;
+      margin-bottom: 30px;
+      border: 1px solid #ccc;
+    }
+
+    .section {
+      margin-bottom: 50px;
+    }
+
+    .item {
+      margin-bottom: 20px;
+      padding: 15px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .item strong {
+      display: inline-block;
+      width: 90px;
+    }
+
+    .back-button {
+      display: block;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .back-button a {
+      font-size: 16px;
+      text-decoration: none;
+      color: #333;
+      border: 1px solid #333;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+    .back-button a:hover {
+      background-color: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Library Database</h1>
+
+  <input type="text" id="searchInput" placeholder="Search by title or author...">
+
+  <!-- ==== AUDIOBOOKS ==== -->
+<!-- ==== AUDIOBOOKS ==== -->
+<div class="section" id="audiobooks">
+  <h2>Audiobooks</h2>
+
+  <div class="item" data-type="audiobook" data-title="The Complete fiction" data-author="H.P. Lovecraft">
+    <strong>Title:</strong> The Complete fiction<br>
+    <strong>Author:</strong> H.P. Lovecraft<br>
+    <strong>Genre:</strong> Horror<br>
+    <strong>Price:</strong> 20.30€
+  </div>
+  <div class="item" data-type="audiobook" data-title="The old man and the sea" data-author="Ernest Hemingway">
+    <strong>Title:</strong> The old man and the sea<br>
+    <strong>Author:</strong> Ernest Hemingway<br>
+    <strong>Genre:</strong> Fiction<br>
+    <strong>Price:</strong> 9.99€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Jingo" data-author="Terry Pratchett">
+    <strong>Title:</strong> Jingo<br>
+    <strong>Author:</strong> Terry Pratchett<br>
+    <strong>Genre:</strong> Fantasy, Detective<br>
+    <strong>Price:</strong> 10.50€
+  </div>
+  <div class="item" data-type="audiobook" data-title="The Great Gatsby" data-author="Francis Scott Fitzgerald">
+    <strong>Title:</strong> The Great Gatsby<br>
+    <strong>Author:</strong> Francis Scott Fitzgerald<br>
+    <strong>Genre:</strong> Romance<br>
+    <strong>Price:</strong> 7.40€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Dracula" data-author="Bram Stoker">
+    <strong>Title:</strong> Dracula<br>
+    <strong>Author:</strong> Bram Stoker<br>
+    <strong>Genre:</strong> Horror, Fantasy<br>
+    <strong>Price:</strong> 6.00€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Dream quest of unknown Kadath" data-author="H.P. Lovecraft">
+    <strong>Title:</strong> Dream quest of unknown Kadath<br>
+    <strong>Author:</strong> H.P. Lovecraft<br>
+    <strong>Genre:</strong> Fantasy, Adventures<br>
+    <strong>Price:</strong> 13.45€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Miss Marple: complete short stories" data-author="Agatha Christie">
+    <strong>Title:</strong> Miss Marple: complete short stories<br>
+    <strong>Author:</strong> Agatha Christie<br>
+    <strong>Genre:</strong> Detective<br>
+    <strong>Price:</strong> 30.99€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Coraline" data-author="Neil Gaiman">
+    <strong>Title:</strong> Coraline<br>
+    <strong>Author:</strong> Neil Gaiman<br>
+    <strong>Genre:</strong> Fantasy, Horror<br>
+    <strong>Price:</strong> 5.99€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Devine comedy" data-author="Dante Alighieri">
+    <strong>Title:</strong> Devine comedy<br>
+    <strong>Author:</strong> Dante Alighieri<br>
+    <strong>Genre:</strong> Fiction, Adventures<br>
+    <strong>Price:</strong> 6.48€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Three musketeers" data-author="Alexander Dumas">
+    <strong>Title:</strong> Three musketeers<br>
+    <strong>Author:</strong> Alexander Dumas<br>
+    <strong>Genre:</strong> Adventures<br>
+    <strong>Price:</strong> 9.20€
+  </div>
+  <div class="item" data-type="audiobook" data-title="The beautiful and damned" data-author="Francis Scott Fitzgerald">
+    <strong>Title:</strong> The beautiful and damned<br>
+    <strong>Author:</strong> Francis Scott Fitzgerald<br>
+    <strong>Genre:</strong> Fiction, Romance<br>
+    <strong>Price:</strong> 5.70€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Going Postal" data-author="Terry Pratchett">
+    <strong>Title:</strong> Going Postal<br>
+    <strong>Author:</strong> Terry Pratchett<br>
+    <strong>Genre:</strong> Fantasy, Detective<br>
+    <strong>Price:</strong> 15.35€
+  </div>
+  <div class="item" data-type="audiobook" data-title="Dune: part 2" data-author="Frank Herber">
+    <strong>Title:</strong> Dune: part 2<br>
+    <strong>Author:</strong> Frank Herber<br>
+    <strong>Genre:</strong> Science fiction<br>
+    <strong>Price:</strong> 3.98€
+  </div>
+</div>
+
+<!-- ==== E-BOOKS ==== -->
+<div class="section" id="ebooks">
+  <h2>E-books</h2>
+
+  <div class="item" data-type="ebook" data-title="A farewell to arms" data-author="Ernest Hemingway">
+    <strong>Title:</strong> A farewell to arms<br>
+    <strong>Author:</strong> Ernest Hemingway<br>
+    <strong>Genre:</strong> Fiction<br>
+    <strong>Price:</strong> 10.55€
+  </div>
+  <div class="item" data-type="ebook" data-title="Inferno" data-author="Dante Alighieri">
+    <strong>Title:</strong> Inferno<br>
+    <strong>Author:</strong> Dante Alighieri<br>
+    <strong>Genre:</strong> Fiction<br>
+    <strong>Price:</strong> 5.99€
+  </div>
+  <div class="item" data-type="ebook" data-title="The whisperer in the darkness" data-author="H.P. Lovecraft">
+    <strong>Title:</strong> The whisperer in the darkness<br>
+    <strong>Author:</strong> H.P. Lovecraft<br>
+    <strong>Genre:</strong> Horror, Science fiction<br>
+    <strong>Price:</strong> 14.50€
+  </div>
+  <div class="item" data-type="ebook" data-title="Dragons at Crumbling castle and other short stories" data-author="Terry Pratchett">
+    <strong>Title:</strong> Dragons at Crumbling castle and other short stories<br>
+    <strong>Author:</strong> Terry Pratchett<br>
+    <strong>Genre:</strong> Fantasy<br>
+    <strong>Price:</strong> 20.45€
+  </div>
+  <div class="item" data-type="ebook" data-title="ABC murders" data-author="Agatha Christie">
+    <strong>Title:</strong> ABC murders<br>
+    <strong>Author:</strong> Agatha Christie<br>
+    <strong>Genre:</strong> Detective<br>
+    <strong>Price:</strong> 13.59€
+  </div>
+  <div class="item" data-type="ebook" data-title="Dune: full collection" data-author="Frank Herber">
+    <strong>Title:</strong> Dune: full collection<br>
+    <strong>Author:</strong> Frank Herber<br>
+    <strong>Genre:</strong> Science fiction<br>
+    <strong>Price:</strong> 30.00€
+  </div>
+  <div class="item" data-type="ebook" data-title="The Truth" data-author="Terry Pratchett">
+    <strong>Title:</strong> The Truth<br>
+    <strong>Author:</strong> Terry Pratchett<br>
+    <strong>Genre:</strong> Fantasy, Fiction<br>
+    <strong>Price:</strong> 8.79€
+  </div>
+  <div class="item" data-type="ebook" data-title="The count of Monte Cristo" data-author="Alexander Dumas">
+    <strong>Title:</strong> The count of Monte Cristo<br>
+    <strong>Author:</strong> Alexander Dumas<br>
+    <strong>Genre:</strong> Fiction, Adventures<br>
+    <strong>Price:</strong> 6.99€
+  </div>
+  <div class="item" data-type="ebook" data-title="The call of Cthulhu" data-author="H.P. Lovecraft">
+    <strong>Title:</strong> The call of Cthulhu<br>
+    <strong>Author:</strong> H.P. Lovecraft<br>
+    <strong>Genre:</strong> Horror<br>
+    <strong>Price:</strong> 13.60€
+  </div>
+  <div class="item" data-type="ebook" data-title="Murder on the Orient Express" data-author="Agatha Christie">
+    <strong>Title:</strong> Murder on the Orient Express<br>
+    <strong>Author:</strong> Agatha Christie<br>
+    <strong>Genre:</strong> Detective<br>
+    <strong>Price:</strong> 5.60€
+  </div>
+</div>
+
+<!-- ==== PODCASTS ==== -->
+<div class="section" id="podcasts">
+  <h2>Podcasts</h2>
+
+  <div class="item" data-type="podcast" data-title="Midsummer horror" data-author="BBC">
+    <strong>Title:</strong> Midsummer horror<br>
+    <strong>Author:</strong> BBC<br>
+    <strong>Genre:</strong> Horror<br>
+    <strong>Price:</strong> 10.00€
+  </div>
+  <div class="item" data-type="podcast" data-title="Darknet Diaries" data-author="Jack Rhysider">
+    <strong>Title:</strong> Darknet Diaries<br>
+    <strong>Author:</strong> Jack Rhysider<br>
+    <strong>Genre:</strong> Nonfiction<br>
+    <strong>Price:</strong> 5.66€
+  </div>
+  <div class="item" data-type="podcast" data-title="Wind Down" data-author="BBC">
+    <strong>Title:</strong> Wind Down<br>
+    <strong>Author:</strong> BBC<br>
+    <strong>Genre:</strong> Nonfiction<br>
+    <strong>Price:</strong> 10.00€
+  </div>
+  <div class="item" data-type="podcast" data-title="Revolutions" data-author="Mike Duncan">
+    <strong>Title:</strong> Revolutions<br>
+    <strong>Author:</strong> Mike Duncan<br>
+    <strong>Genre:</strong> Educational<br>
+    <strong>Price:</strong> 4.99€
+  </div>
+  <div class="item" data-type="podcast" data-title="Worklife with Adam Grant" data-author="Adam Grant">
+    <strong>Title:</strong> Worklife with Adam Grant<br>
+    <strong>Author:</strong> Adam Grant<br>
+    <strong>Genre:</strong> Nonfiction<br>
+    <strong>Price:</strong> 4.15€
+  </div>
+  <div class="item" data-type="podcast" data-title="Today in focus" data-author="The Guardian">
+    <strong>Title:</strong> Today in focus<br>
+    <strong>Author:</strong> The Guardian<br>
+    <strong>Genre:</strong> Nonfiction<br>
+    <strong>Price:</strong> 5.15€
+  </div>
+</div>
+
+  <div class="back-button">
+    <a href="index.html">← Back to the homepage</a>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const items = document.querySelectorAll('.item');
+
+    searchInput.addEventListener('input', function () {
+      const query = this.value.toLowerCase();
+      items.forEach(item => {
+        const title = item.getAttribute('data-title').toLowerCase();
+        const author = item.getAttribute('data-author').toLowerCase();
+        if (title.includes(query) || author.includes(query)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  </script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const searchInput = document.getElementById('searchInput');
+    const items = document.querySelectorAll('.item');
+
+    // Получаем query из URL
+    const params = new URLSearchParams(window.location.search);
+    const query = params.get('search') ? params.get('search').toLowerCase().trim() : '';
+
+    // Если есть поисковый запрос — фильтруем
+    if (query) {
+      if (searchInput) searchInput.value = query;
+
+      items.forEach(item => {
+        const title = item.getAttribute('data-title').toLowerCase();
+        const author = item.getAttribute('data-author').toLowerCase();
+
+        if (title.includes(query) || author.includes(query)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // Живой фильтр внутри базы
+    if (searchInput) {
+      searchInput.addEventListener('input', () => {
+        const newQuery = searchInput.value.toLowerCase().trim();
+        items.forEach(item => {
+          const title = item.getAttribute('data-title').toLowerCase();
+          const author = item.getAttribute('data-author').toLowerCase();
+
+          if (title.includes(newQuery) || author.includes(newQuery)) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    }
+  });
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const items = document.querySelectorAll('.item');
+  const searchInput = document.getElementById('searchInput');
+
+  const params = new URLSearchParams(window.location.search);
+  const search = params.get('search')?.toLowerCase() || '';
+  const type = params.get('type')?.toLowerCase() || '';
+  const genre = params.get('genre')?.toLowerCase() || '';
+
+  function show(item) {
+    item.style.display = 'block';
+  }
+
+  function hide(item) {
+    item.style.display = 'none';
+  }
+
+  // Фильтрация по параметрам
+  items.forEach(item => {
+    const itemTitle = item.getAttribute('data-title').toLowerCase();
+    const itemAuthor = item.getAttribute('data-author').toLowerCase();
+    const itemType = item.getAttribute('data-type').toLowerCase();
+    const itemGenre = item.getAttribute('data-genre').toLowerCase();
+
+    const matchesSearch = search
+      ? itemTitle.includes(search) || itemAuthor.includes(search)
+      : true;
+
+    const matchesType = type
+      ? itemType === type
+      : true;
+
+    const matchesGenre = genre
+      ? itemGenre.includes(genre)
+      : true;
+
+    if (matchesSearch && matchesType && matchesGenre) {
+      show(item);
+    } else {
+      hide(item);
+    }
+  });
+
+  // Обработка ручного поиска
+  if (searchInput) {
+    searchInput.addEventListener("input", e => {
+      const q = e.target.value.toLowerCase();
+      items.forEach(item => {
+        const title = item.getAttribute('data-title').toLowerCase();
+        const author = item.getAttribute('data-author').toLowerCase();
+        if (title.includes(q) || author.includes(q)) {
+          show(item);
+        } else {
+          hide(item);
+        }
+      });
+    });
+  }
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const items = document.querySelectorAll('.item');
+  const searchInput = document.getElementById('searchInput');
+
+  const params = new URLSearchParams(window.location.search);
+  const search = params.get('search')?.toLowerCase() || '';
+  const type = params.get('type')?.toLowerCase() || '';
+  const genre = params.get('genre')?.toLowerCase() || '';
+
+  function show(item) {
+    item.style.display = 'block';
+  }
+
+  function hide(item) {
+    item.style.display = 'none';
+  }
+
+  // Фильтрация по параметрам
+  items.forEach(item => {
+    const itemTitle = item.getAttribute('data-title').toLowerCase();
+    const itemAuthor = item.getAttribute('data-author').toLowerCase();
+    const itemType = item.getAttribute('data-type').toLowerCase();
+    const itemGenre = item.getAttribute('data-genre').toLowerCase();
+
+    const matchesSearch = search
+      ? itemTitle.includes(search) || itemAuthor.includes(search)
+      : true;
+
+    const matchesType = type
+      ? itemType === type
+      : true;
+
+    const matchesGenre = genre
+      ? itemGenre.includes(genre)
+      : true;
+
+    if (matchesSearch && matchesType && matchesGenre) {
+      show(item);
+    } else {
+      hide(item);
+    }
+  });
+
+  // Обработка ручного поиска
+  if (searchInput) {
+    searchInput.addEventListener("input", e => {
+      const q = e.target.value.toLowerCase();
+      items.forEach(item => {
+        const title = item.getAttribute('data-title').toLowerCase();
+        const author = item.getAttribute('data-author').toLowerCase();
+        if (title.includes(q) || author.includes(q)) {
+          show(item);
+        } else {
+          hide(item);
+        }
+      });
+    });
+  }
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const type = params.get("type");
+  const genre = params.get("genre");
+
+  const allEntries = document.querySelectorAll(".entry");
+  let anyVisible = false;
+
+  allEntries.forEach(entry => {
+    const entryType = entry.getAttribute("data-type");
+    const entryGenre = entry.getAttribute("data-genre");
+
+    const match = (!type || entryType === type) && (!genre || entryGenre === genre);
+
+    entry.style.display = match ? "block" : "none";
+
+    if (match) anyVisible = true;
+  });
+
+  if (!anyVisible) {
+    const message = document.createElement("p");
+    message.textContent = "No entries found for this category.";
+    document.body.appendChild(message);
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Podcasts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Germania+One&family=Grenze&family=Balthazar&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #dec4fc;
+      font-family: 'Balthazar', serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #514066;
+      color: black;
+      padding: 20px;
+      text-align: left;
+      font-family: 'Germania One', sans-serif;
+      font-size: 36px;
+      border-bottom: 1.5px solid #141019;
+    }
+
+    .filters-title {
+      font-family: 'Grenze', serif;
+      font-size: 20px;
+      margin: 20px;
+      text-align: left;
+      color: #141019;
+    }
+
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      padding: 0 20px;
+      margin-bottom: 30px;
+    }
+
+    .filter-button {
+      background-color: #514066;
+      border: 5px solid #141019;
+      color: white;
+      padding: 10px;
+      font-family: 'Balthazar', serif;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .filter-button:hover {
+      background-color: #c3a9f0;
+    }
+
+    .podcast-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .podcast-item {
+      border: 1.5px solid #141019;
+      padding: 10px;
+      background-color: white;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      cursor: pointer;
+    }
+
+    .podcast-item img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border: 1.5px solid #141019;
+    }
+
+    .podcast-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .podcast-title {
+      font-family: 'Grenze', serif;
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .podcast-details {
+      font-size: 14px;
+      margin: 2px 0;
+    }
+
+
+     .back-button {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background-color: #514066;
+      color: #FFF0F5;
+      text-decoration: none;
+      font-family: 'Grenze', serif;
+      border: 1.5mm solid #141019;
+    }
+  </style>
+</head>
+<body>
+  <header>Podcasts</header>
+
+  <div class="filters-title">Filters</div>
+
+  <div class="filters">
+    <button class="filter-button" onclick="filterPrice('more')">Price > 5€</button>
+    <button class="filter-button" onclick="filterPrice('less')">Price < 5€</button>
+    <button class="filter-button" onclick="filterSize('more')">Size > 1h</button>
+    <button class="filter-button" onclick="filterSize('less')">Size < 1h</button>
+    <button class="filter-button" onclick="sortAlphabetically()">Alphabet Order</button>
+    <button class="filter-button" onclick="resetFilters()">Reset Filters</button>
+  </div>
+
+<div id="podcastList">
+  <div class="podcast-item" data-title="Midsummer horror" data-price="10.00" data-size="more">
+    <img src="images/midsummer_horror.jpg" alt="Midsummer Horror" class="podcast-cover" />
+    <div class="podcast-details">
+      <h3>Midsummer horror</h3>
+      <p>by BBC</p>
+      <p>€10.00</p>
+    </div>
+  </div>
+
+  <div class="podcast-item" data-title="Darknet Diaries" data-price="5.66" data-size="more">
+    <img src="images/darknet_diaries.jpg" alt="Darknet Diaries" class="podcast-cover" />
+    <div class="podcast-details">
+      <h3>Darknet Diaries</h3>
+      <p>by Jack Rhysider</p>
+      <p>€5.66</p>
+    </div>
+  </div>
+
+  <div class="podcast-item" data-title="Wind Down" data-price="10.00" data-size="more">
+    <img src="images/wind_down.jpg" alt="Wind Down" class="podcast-cover" />
+    <div class="podcast-details">
+      <h3>Wind Down</h3>
+      <p>by BBC</p>
+      <p>€10.00</p>
+    </div>
+  </div>
+
+  <div class="podcast-item" data-title="Revolutions" data-price="4.99" data-size="more">
+    <img src="images/revolutions.jpg" alt="Revolutions" class="podcast-cover" />
+    <div class="podcast-details">
+      <h3>Revolutions</h3>
+      <p>by Mike Duncan</p>
+      <p>€4.99</p>
+    </div>
+  </div>
+
+  <div class="podcast-item" data-title="Worklife with Adam Grant" data-price="4.15" data-size="less">
+    <img src="images/worklife.jpg" alt="Worklife" class="podcast-cover" />
+    <div class="podcast-details">
+      <h3>Worklife with Adam Grant</h3>
+      <p>by Adam Grant</p>
+      <p>€4.15</p>
+    </div>
+  </div>
+
+  <div class="podcast-item" data-title="Today in focus" data-price="5.15" data-size="less">
+    <img src="images/today_in_focus.jpg" alt="Today in focus" class="podcast-cover" />
+    <div class="podcast-details">
+      <h3>Today in focus</h3>
+      <p>by The Guardian</p>
+      <p>€5.15</p>
+    </div>
+  </div>
+</div>
+
+  <button class="back-button" onclick="location.href='index.html'">Back to the homepage</button>
+
+  <script src="podcasts.js"></script>
+</body>
+</html>

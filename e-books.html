@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-books</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Balthazar&family=Germania+One&family=Grenze&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #dec4fc;
+      font-family: 'Balthazar', serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #514066;
+      padding: 20px;
+    }
+
+    h1 {
+      font-family: 'Germania One', cursive;
+      color: black;
+      font-size: 32px;
+      margin: 0;
+    }
+
+
+    .filters-section {
+      padding: 20px;
+    }
+
+    .filters-section h2 {
+      font-family: 'Grenze', serif;
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #141019;
+    }
+
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      font-family: 'Balthazar', serif;
+    }
+
+    .filter-group {
+      background-color: #514066;
+      border: 1.5mm solid #141019;
+      padding: 10px;
+      position: relative;
+    }
+
+    .filter-group button {
+      background-color: #514066;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      font-family: 'Balthazar', serif;
+      padding: 5px 10px;
+    }
+
+    .dropdown {
+      display: none;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      background-color: #FFF0F5;
+      border: 1px solid #141019;
+      z-index: 10;
+    }
+
+    .dropdown a {
+      display: block;
+      padding: 5px 10px;
+      text-decoration: none;
+      color: #141019;
+    }
+
+    .dropdown a:hover {
+      background-color: #eee;
+    }
+
+    .book-list {
+      padding: 20px;
+    }
+
+    .book-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      border-bottom: 1px solid #141019;
+      padding-bottom: 10px;
+    }
+
+    .book-cover {
+      width: 60px;
+      height: 90px;
+      border: 2px solid #514066;
+      margin-right: 15px;
+      object-fit: cover;
+    }
+
+    .book-title {
+      font-family: 'Grenze', serif;
+      font-size: 18px;
+      color: #141019;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .book-meta {
+      font-family: 'Grenze', serif;
+      font-size: 14px;
+      color: #333;
+      margin-top: 4px;
+    }
+
+    .back-button, .reset-button {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background-color: #514066;
+      color: #FFF0F5;
+      text-decoration: none;
+      font-family: 'Grenze', serif;
+      border: 1.5mm solid #141019;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>E-books</h1>
+  </header>
+
+  <section class="filters-section">
+    <h2>Filters</h2>
+    <div class="filters">
+      <div class="filter-group">
+        <button onclick="toggleDropdown('price-dropdown')">Price</button>
+        <div id="price-dropdown" class="dropdown">
+          <a href="#" onclick="filterByPrice(10)">Less than 10€</a>
+          <a href="#" onclick="filterByPrice(50)">Less than 50€</a>
+        </div>
+      </div>
+      <div class="filter-group">
+        <button onclick="toggleDropdown('author-dropdown')">Author</button>
+        <div id="author-dropdown" class="dropdown">
+          <a href="#" onclick="filterByAuthor('Lovecraft')">H. P. Lovecraft</a>
+          <a href="#" onclick="filterByAuthor('Terry Pratchett')">Terry Pratchett</a>
+          <a href="#" onclick="filterByAuthor('Dante Alighieri')">Dante Alighieri</a>
+          <a href="#" onclick="filterByAuthor('Alexander Duumas')">Alexander Dumas</a>
+          <a href="#" onclick="filterByAuthor('Frank Herbert')">Frank Herbert</a>
+          <a href="#" onclick="filterByAuthor('Agatha Christie')">Agatha Christie</a>
+          <a href="#" onclick="filterByAuthor('F. Scott Fitzgerald')">F. Scott Fitzgerald</a>
+          <a href="#" onclick="filterByAuthor('Ernest Hemingway')">Ernest Hemingway</a>
+        </div>
+      </div>
+      <div class="filter-group">
+        <button onclick="toggleDropdown('genre-dropdown')">Genre</button>
+        <div id="genre-dropdown" class="dropdown">
+          <a href="#" onclick="filterByGenre('Fantasy')">Fantasy</a>
+          <a href="#" onclick="filterByGenre('Romance')">Romance</a>
+          <a href="#" onclick="filterByGenre('Fiction')">Fiction</a>
+          <a href="#" onclick="filterByGenre('Science fiction')">Science fiction</a>
+          <a href="#" onclick="filterByGenre('Detective')">Detective</a>
+          <a href="#" onclick="filterByGenre('Horror')">Horror</a>
+          <a href="#" onclick="filterByGenre('Adventures')">Adventures</a>
+          <a href="#" onclick="filterByGenre('Educational')">Educational</a>
+          <a href="#" onclick="filterByGenre('Nonfiction')">Nonfiction</a>
+        </div>
+      </div>
+      <div class="filter-group">
+        <button onclick="sortAlphabetically()">Alphabet Order</button>
+      </div>
+      <div class="filter-group">
+        <button class="reset-button" onclick="resetFilters()">Reset Filters</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="book-list" id="bookList">
+    <div class="book-item" data-genre="Fiction">
+      <img src="images/arms_farewell.jpg" class="book-cover" alt="A farewell to arms" />
+      <div>
+        <a href="#" class="book-title">A farewell to arms</a>
+        <div class="book-meta">Author: Erest Hemingway<br>Genre: fiction<br>Price: 10.55€</div>
+      </div>
+    </div>
+    <div class="book-item" data-genre="Fiction">
+      <img src="images/inferno.jpg" class="book-cover" alt="Inferno" />
+      <div>
+        <a href="#" class="book-title">Inferno</a>
+        <div class="book-meta">Author: Dante Alighieri<br>Genre: Fiction<br>Price: 5.99€</div>
+      </div>
+    </div>
+    <div class="book-item" data-genre="Horror,Science fiction">
+      <img src="images/whisperer.jpg" class="book-cover" alt="The Whisperer in Darkness" />
+      <div>
+        <a href="#" class="book-title">The Whisperer in Darkness</a>
+        <div class="book-meta">Author: H. P. Lovecraft<br>Genre: Horror, Science fiction<br>Price: 14.50€</div>
+      </div>
+    </div>
+    <div class="book-item" data-genre="Fantasy">
+      <img src="images/dragons.jpg" class="book-cover" alt="Dragons at Crumbling castle and other short stories" />
+      <div>
+        <a href="#" class="book-title">Dragons at Crumbling castle and other short stories</a>
+        <div class="book-meta">Author: Terry Pratchett<br>Genre: Fantasy<br>Price: 20.45€</div>
+      </div>
+    </div>
+    <div class="book-item" data-genre="Detective">
+      <img src="images/ABC_merders.jpg" class="book-cover" alt="The ABC murders" />
+      <div>
+         <a href="#" class="book-title">The ABC murders</a>
+        <div class="book-meta">Author: Agatha Christie<br>Genre: Detective<br>Price: 13.59€</div>
+      </div>
+    </div>
+    <div class="book-item" data-genre="Science fiction">
+      <img src="images/dune_fullcollection.jpg" class="book-cover" alt="Dune: full collection" />
+      <div>
+        <a href="#" class="book-title">Dune: full collection</a>
+        <div class="book-meta">Author: Frank Herbert<br>Genre: Science fiction<br>Price: 30.00€</div>
+      </div>
+    </div>
+    <div class="book-item" data-genre="Fantasy,Fiction">
+      <img src="images/the_truth.jpg" class="book-cover" alt="The Truth" />
+      <div>
+        <a href="#" class="book-title">The Truth</a>
+        <div class="book-meta">Author: Terry Pratchett<br>Genre: Fantasy, Fiction<br>Price: 8.79€</div>
+      </div>
+    </div>
+    <div class="book-item" data-genre="Fiction, Adventures">
+      <img src="images/count.jpg" class="book-cover" alt="The Count of Monte Cristo" />
+      <div>
+        <a href="#" class="book-title">The Count of Monte Cristo</a>
+        <div class="book-meta">Author: Alexander Dumas<br>Genre: Fiction, Adventures<br>Price: 6.99€</div>
+      </div>
+    </div>
+  </section>
+
+  <a class="back-button" href="index.html">Back to the homepage</a>
+
+  <script src="e-books.js"></script>
+</body>
+</html>

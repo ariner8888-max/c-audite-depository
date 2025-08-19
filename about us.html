@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+
+  <!-- Шрифты -->
+  <link href="https://fonts.googleapis.com/css2?family=Germania+One&family=Balthazar&display=swap" rel="stylesheet"/>
+
+  <!-- Иконки Font Awesome (для телефона и email) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #dec4fc;
+      font-family: 'Balthazar', serif;
+      color: #141019;
+    }
+
+    header {
+      background-color: #514066;
+      padding: 30px 0;
+      text-align: center;
+      margin: 0;
+    }
+
+    header h1 {
+      font-family: 'Germania One', cursive;
+      font-size: 3rem;
+      color: black;
+      margin: 10;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 25px;
+      font-size: 1.3rem;
+    }
+
+    .contact-item img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    .contact-item a {
+      text-decoration: none;
+      color: #141019;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    .phone, .email {
+      user-select: all;
+    }
+
+    .back-button {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background-color: #514066;
+      border: 1.5mm solid #141019;
+      padding: 10px 15px;
+      font-family: 'Balthazar', serif;
+      font-size: 1rem;
+      color: #141019;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #514066;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .contact-item {
+        font-size: 1.1rem;
+      }
+
+      .contact-item img {
+        width: 28px;
+        height: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>About us</h1>
+  </header>
+
+  <div class="container">
+    <div class="contact-item">
+      <img src="images/instagram.jpg" alt="Instagram logo" />
+      <a href="https://www.instagram.com/cauditedepository/profilecard/?igsh=Ym5ucmUwb2wyeXo4" target="_blank">Instagram</a>
+    </div>
+
+    <div class="contact-item">
+      <img src="images/facebook.jpg" alt="Facebook logo" />
+      <span>Facebook (coming soon)</span>
+    </div>
+
+    <div class="contact-item">
+      <img src="images/tumblr.jpg" alt="Tumblr logo" />
+      <a href="https://www.tumblr.com/cauditedepisitory?source=share" target="_blank">Tumblr</a>
+    </div>
+
+    <div class="contact-item">
+      <i class="fas fa-phone"></i>
+      <span class="phone">345 866 752 136</span>
+    </div>
+
+    <div class="contact-item">
+      <i class="fas fa-envelope"></i>
+      <span class="email">cauditedepository@gmail.com</span>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-button">
+    <i class="fas fa-arrow-left"></i> Back to homepage
+  </a>
+</body>
+</html>

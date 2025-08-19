@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  font-family: 'Balthazar', serif;
+  background-color: #dec4fc;
+  color: #141019;
+}
+
+header {
+  background-color: #514066;
+  padding: 20px;
+  font-family: Germania One;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 0; 
+  font-family: Germania One;
+}
+
+.logo-img {
+  height: 110px; 
+  vertical-align: middle;
+  margin-right: 8px;
+  font-family: Germania One;
+}
+
+.site-title {
+  font-size: 24px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  font-family: Germania One;
+}
+.search-section {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  border: 1.5mm solid #141019;
+  background: white;
+  padding: 5px 10px;
+  width: 60%;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-family: 'Grenze', serif;
+  font-size: 16px;
+  background-color: transparent;
+}
+
+.search-icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.recommendations {
+  text-align: center;
+  font-family: 'Grenze', serif;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 60%;
+  margin: 0 auto;
+  border: 1.5mm solid #141019;
+}
+
+.book-grid img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.categories {
+  margin: 30px;
+  font-family: 'Grenze', serif;
+}
+
+.categories-title {
+    background-color:#514066;
+    color:#FFF0F5;
+    font-weight:bold;
+    width:fit-content;
+}
+
+.category-header {
+  background-color: #514066;
+  color: #FFF0F5;
+  padding: 10px;
+  font-weight: bold;
+  border: 1.5mm solid #141019;
+  width: fit-content;
+}
+
+.category-columns {
+  display: flex;
+  justify-content: space-around;
+  color: #FFF0F5;
+  border: 1.5mm solid #141019;
+}
+
+.category-block {
+  padding: 20px;
+  text-align: center;
+  flex: 1;
+  color: #FFF0F5;
+  border-left: 1.5mm solid #141019;
+}
+
+.category-block:first-child {
+  border-left: none;
+}
+
+.category-title {
+  display: block;
+  font-weight: bold;
+  background-color: #514066;
+  padding: 5px;
+  margin-bottom: 10px;
+  color: #FFF0F5;
+  border: 1.5mm solid #141019;
+  text-decoration: none;
+}
+
+.size-title {
+  margin-top: 15px;
+  font-weight: bold;
+  background-color: #514066;
+  color: #FFF0F5;
+  padding: 5px;
+  border: 1.5mm solid #141019;
+}
+
+.category-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.category-block li a {
+  text-decoration: none;
+  color: #141019;
+  display: block;
+  margin: 5px 0;
+}
+
+footer {
+  background-color: #514066;
+  text-align: center;
+  padding: 15px;
+  font-family: 'Grenze', serif;
+}
+
+footer a {
+  color: #141019;
+  text-decoration: none;
+  font-weight: bold;
+}

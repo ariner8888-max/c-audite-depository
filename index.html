@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>C Audite Depository</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Balthazar&family=Germania+One&family=Grenze&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+  <h1 id="logo">
+  <img src="Alisa logo.svg" alt="Logo" class="logo-img" />
+  Audite depository
+</h1>
+  </header>
+
+<section class="search-section">
+  <form action="database.html" method="get" style="display: flex; max-width: 600px; margin: auto;">
+    <input 
+      type="text" 
+      name="search" 
+      placeholder="Search by author or title (e.g. Terry Pratchett)" 
+      required 
+      style="flex: 1; padding: 10px; font-size: 16px;">
+    <button 
+      type="submit" 
+      style="padding: 10px 20px; font-size: 16px; background-color: #514066; color: #fff; border: solid; border-color:black; borger-width: 10px ;">
+      Search
+    </button>
+  </form>
+</section>
+
+<section class="recommendations">
+  <h2>Recommended for you</h2>
+  <div id="book-grid" class="book-grid">
+    <a id="link0"><img id="img0" src="book1.jpg" alt="Book 1"></a>
+    <a id="link1"><img id="img1" src="book2.jpg" alt="Book 2"></a>
+    <a id="link2"><img id="img2" src="book3.jpg" alt="Book 3"></a>
+    <a id="link3"><img id="img3" src="book4.jpg" alt="Book 4"></a>
+  </div>
+</section>
+
+<section class="categories">
+  <div class="category-header">Categories</div>
+  <div class="category-columns">
+
+    <!-- E-books -->
+    <div class="category-block">
+      <a href="e-books.html" class="category-title">E-books</a>
+      <ul>
+        <li><a href="database.html?type=ebook&genre=Romance">Romance</a></li>
+        <li><a href="database.html?type=ebook&genre=Detective">Detective</a></li>
+        <li><a href="database.html?type=ebook&genre=Nonfiction">Nonfiction</a></li>
+        <li><a href="database.html?type=ebook&genre=Science fiction">Science fiction</a></li>
+        <li><a href="database.html?type=ebook&genre=Fantasy">Fantasy</a></li>
+        <li><a href="database.html?type=ebook&genre=Educational">Educational</a></li>
+      </ul>
+      <div class="size-title">Size</div>
+      <ul>
+        <li><a href="#">Short story</a></li>
+        <li><a href="#">Collection of short stories</a></li>
+        <li><a href="#">Novel</a></li>
+      </ul>
+    </div>
+
+    <!-- Audiobooks -->
+    <div class="category-block">
+      <a href="audiobooks.html" class="category-title">Audiobooks</a>
+      <ul>
+        <li><a href="database.html?type=audiobook&genre=Romance">Romance</a></li>
+        <li><a href="database.html?type=audiobook&genre=Detective">Detective</a></li>
+        <li><a href="database.html?type=audiobook&genre=Nonfiction">Nonfiction</a></li>
+        <li><a href="database.html?type=audiobook&genre=Science fiction">Science fiction</a></li>
+        <li><a href="database.html?type=audiobook&genre=Fantasy">Fantasy</a></li>
+        <li><a href="database.html?type=audiobook&genre=Educational">Educational</a></li>
+      </ul>
+      <div class="size-title">Size</div>
+      <ul>
+        <li><a href="#">Short story</a></li>
+        <li><a href="#">Collection of short stories</a></li>
+        <li><a href="#">Novel</a></li>
+      </ul>
+    </div>
+
+    <!-- Podcasts -->
+    <div class="category-block">
+      <a href="podcasts.html" class="category-title">Podcasts</a>
+      <ul>
+        <li><a href="database.html?type=podcast&genre=Romance">Romance</a></li>
+        <li><a href="database.html?type=podcast&genre=Detective">Detective</a></li>
+        <li><a href="database.html?type=podcast&genre=Nonfiction">Nonfiction</a></li>
+        <li><a href="database.html?type=podcast&genre=Science fiction">Science fiction</a></li>
+        <li><a href="database.html?type=podcast&genre=Fantasy">Fantasy</a></li>
+        <li><a href="database.html?type=podcast&genre=Educational">Educational</a></li>
+      </ul>
+      <div class="size-title">Size</div>
+      <ul>
+        <li><a href="#">Above an hour</a></li>
+        <li><a href="#">Below an hour</a></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+  <footer>
+    <a href="about us.html">About us</a>
+  </footer>
+</body>
+</html>
